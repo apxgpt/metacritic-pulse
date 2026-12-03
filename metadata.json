@@ -1,0 +1,6 @@
+{
+  "name": "Metacritic Pulse",
+  "description": "Автоматический сбор игр с Metacritic, анализ отзывов критиков и игроков, разбор летсплеев с YouTube и мониторинг воркеров в реальном времени.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
